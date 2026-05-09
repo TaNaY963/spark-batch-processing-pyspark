@@ -1,0 +1,11 @@
+order_id,product,category,price,quantity,city
+1,Laptop,Electronics,70000,1,Delhi
+2,Phone,Electronics,30000,2,Mumbai
+3,Shoes,Fashion,2500,3,Delhi
+4,Tshirt,Fashion,1200,5,Bangalore
+5,Headphones,Electronics,2000,4,Mumbai
+6,Watch,Accessories,5000,2,Delhi
+7,Laptop,Electronics,70000,1,Delhi
+8,Shoes,Fashion,2500,2,Mumbai
+9,Watch,Accessories,5000,1,Chennai
+10,Phone,Electronics,30000,1,Bangalore
